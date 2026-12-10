@@ -1,0 +1,63 @@
+{
+  "collected_at_utc": "2026-12-09T21:28:02.934059+00:00",
+  "datasets": {
+    "lmms-lab/ScreenSpot-v2": {
+      "revision": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+      "last_modified": "2025-07-25 12:06:37+00:00"
+    },
+    "HongxinLi/ScreenSpot-Pro": {
+      "revision": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+      "last_modified": "2025-03-06 03:02:34+00:00"
+    },
+    "agentsea/wave-ui-25k": {
+      "revision": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08",
+      "last_modified": "2024-07-03 04:13:40+00:00"
+    }
+  },
+  "models": {
+    "Qwen/Qwen2.5-VL-3B-Instruct": {
+      "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "last_modified": "2025-04-06 16:23:42+00:00"
+    },
+    "Qwen/Qwen2.5-VL-7B-Instruct": {
+      "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "last_modified": "2025-04-06 16:23:01+00:00"
+    },
+    "OpenGVLab/InternVL3-2B": {
+      "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+      "last_modified": "2025-09-11 12:49:13+00:00"
+    },
+    "OpenGVLab/InternVL3-2B-hf": {
+      "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+      "last_modified": "2025-09-11 12:49:13+00:00"
+    },
+    "llava-hf/llava-1.5-7b-hf": {
+      "revision": "b234b804b114d9e37bb655e11cbbb5f5e971b7a9",
+      "last_modified": "2025-06-06 08:42:20+00:00"
+    }
+  },
+  "code_tree_sha256": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+  "code_file_count": 19,
+  "code_files": [
+    "analyze_cvzoom.py",
+    "audit_qwen3b_unified_and_mrope.py",
+    "calibrate_abstention.py",
+    "collect_run_provenance.py",
+    "eval_ar_lora_qwen3b.py",
+    "eval_closed_loop_miniwob.py",
+    "eval_closed_loop_miniwob_playwright.py",
+    "eval_qwen3b_4k_ablation.py",
+    "eval_qwen3b_full1272_ar_paired.py",
+    "eval_qwen7b_4k_zeroexp.py",
+    "eval_qwen7b_full1272_ar.py",
+    "inference.py",
+    "train_ar_lora_qwen3b.py",
+    "train_internvl3_mosaic.py",
+    "train_internvl3_seed2027.py",
+    "train_internvl3_seed3407.py",
+    "train_qwen7b_zero_exposure.py",
+    "train_qwen7b_zeroexp_seed2027.py",
+    "train_qwen7b_zeroexp_seed3407.py"
+  ],
+  "miniwob_plusplus_commit": "7fd85d71a4b60325c6585396ec4f48377d049838"
+}

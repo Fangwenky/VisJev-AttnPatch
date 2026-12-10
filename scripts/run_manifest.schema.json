@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://visjev.local/schemas/run_manifest.schema.json",
+  "title": "VisJev canonical run manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_id",
+    "status",
+    "method",
+    "backbone",
+    "checkpoint_sha256",
+    "model_revision",
+    "code_commit",
+    "dataset_revisions",
+    "selection_protocol",
+    "calibration_protocol",
+    "evaluation_subset",
+    "split_spec",
+    "screenspot_selection_count",
+    "screenspot_calibration_count",
+    "platt_a",
+    "platt_b",
+    "zoom_theta",
+    "theta_selection_split",
+    "n",
+    "text_n",
+    "icon_n",
+    "metrics",
+    "latency",
+    "prediction_vectors",
+    "source_json"
+  ],
+  "properties": {
+    "run_id": {"type": "string", "minLength": 1},
+    "status": {"enum": ["canonical", "legacy", "needs_rerun", "deprecated"]},
+    "method": {"type": "string", "minLength": 1},
+    "backbone": {"type": "string", "minLength": 1},
+    "checkpoint_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "model_revision": {"type": ["string", "null"], "minLength": 1},
+    "code_commit": {"type": ["string", "null"], "minLength": 1},
+    "dataset_revisions": {
+      "type": "object",
+      "additionalProperties": {"type": ["string", "null"]}
+    },
+    "selection_protocol": {
+      "enum": ["screenspot_ss80", "waveui_only", "not_applicable"]
+    },
+    "calibration_protocol": {
+      "enum": ["screenspot_ss80", "waveui_only", "none", "not_applicable"]
+    },
+    "evaluation_subset": {"enum": ["matched_300", "heldout_1192", "full_1272", "screenspot_pro_200", "mind2web_offline", "closed_loop"]},
+    "split_spec": {"type": "string", "minLength": 1},
+    "screenspot_selection_count": {"type": "integer", "minimum": 0},
+    "screenspot_calibration_count": {"type": "integer", "minimum": 0},
+    "platt_a": {"type": ["number", "null"]},
+    "platt_b": {"type": ["number", "null"]},
+    "zoom_theta": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "theta_selection_split": {"type": ["string", "null"]},
+    "n": {"type": "integer", "minimum": 1},
+    "text_n": {"type": ["integer", "null"], "minimum": 0},
+    "icon_n": {"type": ["integer", "null"], "minimum": 0},
+    "metrics": {
+      "type": "object",
+      "additionalProperties": {"type": ["number", "null"]}
+    },
+    "latency": {
+      "type": "object",
+      "additionalProperties": {"type": ["number", "null"]}
+    },
+    "prediction_vectors": {
+      "type": "object",
+      "additionalProperties": {"type": ["string", "null"]}
+    },
+    "source_json": {"type": "string", "minLength": 1},
+    "notes": {"type": "string"}
+  }
+}

@@ -1,0 +1,550 @@
+{
+  "manifest_version": "VISJEV-CANONICAL-INDEX-2026-12-09",
+  "entry_count": 43,
+  "canonical_count": 35,
+  "error_count": 0,
+  "warning_count": 8,
+  "errors": [],
+  "warnings": [
+    {
+      "run_id": "llava_ss80_sp_matched300",
+      "check": "status",
+      "detail": "deprecated"
+    },
+    {
+      "run_id": "qwen3b_zeroexp_sp_seed3407",
+      "check": "status",
+      "detail": "deprecated"
+    },
+    {
+      "run_id": "qwen3b_zeroexp_cv85_seed3407",
+      "check": "status",
+      "detail": "deprecated"
+    },
+    {
+      "run_id": "qwen3b_zeroexp_sp_seed2027",
+      "check": "status",
+      "detail": "deprecated"
+    },
+    {
+      "run_id": "qwen3b_zeroexp_cv85_seed2027",
+      "check": "status",
+      "detail": "deprecated"
+    },
+    {
+      "run_id": "llava_ss80_sp_full1272",
+      "check": "status",
+      "detail": "deprecated"
+    },
+    {
+      "run_id": "llava_ss80_cv_full1272",
+      "check": "status",
+      "detail": "deprecated"
+    },
+    {
+      "run_id": "llava_ar_matched300",
+      "check": "status",
+      "detail": "deprecated"
+    }
+  ],
+  "checks": [
+    {
+      "run_id": "qwen3b_ss80_sp_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_ss80_sp_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.000519
+    },
+    {
+      "run_id": "qwen3b_ss80_sp_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "correctness",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen3b_ss80_sp_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "latency",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen3b_ss80_waveui_cv075_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_ss80_waveui_cv075_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.004387
+    },
+    {
+      "run_id": "qwen3b_ss80_waveui_cv075_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "correctness",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen3b_ss80_cv085_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_ss80_cv085_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.003726
+    },
+    {
+      "run_id": "qwen3b_ss80_cv085_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "correctness",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen3b_ss80_naive085_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_ss80_naive085_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.002673
+    },
+    {
+      "run_id": "qwen3b_ss80_naive085_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "correctness",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen3b_ar_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_ar_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.003726
+    },
+    {
+      "run_id": "qwen3b_ar_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "correctness",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen3b_ar_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "latency",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen3b_ar_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "tokens",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen3b_ar_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_ar_matched300",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.0035
+    },
+    {
+      "run_id": "qwen3b_ss80_sp_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_ss80_waveui_cv075_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cv085_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "internvl3_ss80_sp_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "internvl3_ss80_cv90_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "llava_ss80_sp_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_abstention_calibration_waveui",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_miniwob_closed_loop",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_cvzoom_significance",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_zeroexp_sp_seed108",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_zeroexp_sp_seed108",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.000629
+    },
+    {
+      "run_id": "qwen3b_zeroexp_cv85_seed108",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_zeroexp_sp_seed3407",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_zeroexp_sp_seed3407",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.003097
+    },
+    {
+      "run_id": "qwen3b_zeroexp_cv85_seed3407",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_zeroexp_sp_seed2027",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_zeroexp_sp_seed2027",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.000802
+    },
+    {
+      "run_id": "qwen3b_zeroexp_cv85_seed2027",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.006258
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "correctness",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "latency",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cv082_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cv082_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.004151
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cv082_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "correctness",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cv085_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cv085_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.004151
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cv085_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "correctness",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cvselected_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cvselected_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.002547
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cvselected_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "correctness",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen7b_ss80_cv085_audit_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_ss80_cv085_audit_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.000566
+    },
+    {
+      "run_id": "qwen7b_ar_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_ar_matched300",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.0
+    },
+    {
+      "run_id": "qwen7b_ar_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_ar_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.005613
+    },
+    {
+      "run_id": "qwen7b_ar_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "correctness",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen7b_ar_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "latency",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen7b_ar_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "tokens",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen3b_ar_lora_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen3b_ar_lora_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.001588
+    },
+    {
+      "run_id": "qwen3b_ar_lora_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "correctness",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen3b_ar_lora_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "latency",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen3b_ar_lora_full1272",
+      "check": "vector_length",
+      "status": "pass",
+      "vector": "tokens",
+      "length": 1272
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_seed2027_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_seed2027_matched300",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.001
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_seed3407_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_seed3407_matched300",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.004
+    },
+    {
+      "run_id": "internvl3_ss80_sp_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "internvl3_ss80_sp_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.005676
+    },
+    {
+      "run_id": "internvl3_ss80_cv_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "internvl3_ss80_cv_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.004057
+    },
+    {
+      "run_id": "internvl3_ar_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "internvl3_ar_matched300",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.0025
+    },
+    {
+      "run_id": "llava_ss80_sp_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "llava_ss80_sp_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.005928
+    },
+    {
+      "run_id": "llava_ss80_cv_full1272",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "llava_ss80_cv_full1272",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.000142
+    },
+    {
+      "run_id": "llava_ar_matched300",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "llava_ar_matched300",
+      "check": "weighted_overall",
+      "status": "pass",
+      "delta": 0.002
+    },
+    {
+      "run_id": "qwen3b_4k_tiled_zoom_overlap000",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "qwen7b_4k_tiled_zoom_zeroexp",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "mind2web_offline_official_ar",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "mind2web_offline_visjev_3b_sp",
+      "check": "source_hash",
+      "status": "pass"
+    },
+    {
+      "run_id": "mind2web_offline_visjev_3b_cvzoom85",
+      "check": "source_hash",
+      "status": "pass"
+    }
+  ]
+}

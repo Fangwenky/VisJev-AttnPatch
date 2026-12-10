@@ -1,0 +1,179 @@
+{
+  "manifest_version": "ACL2027-P0-LOCKED-2026-12-08",
+  "hardware": "NVIDIA L4 (24 GB VRAM)",
+  "software_stack": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.0",
+    "peft": "0.22.0"
+  },
+  "checkpoints": {
+    "visjev_internvl3_2b_best.pt": {
+      "bytes": 23090460,
+      "size_mb_decimal": 23.09,
+      "size_mib_binary": 22.02,
+      "sha256": "f9bf3c041e4764913cf3c92fdcd8e9b4b2532285f2b2e66d8dc1a0576a9ecdb9"
+    },
+    "visjev_phase6_best.pt": {
+      "bytes": 30491298,
+      "size_mb_decimal": 30.49,
+      "size_mib_binary": 29.08,
+      "sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8"
+    },
+    "visjev_qwen3b_zeroexp_s108.pt": {
+      "bytes": 25565178,
+      "size_mb_decimal": 25.57,
+      "size_mib_binary": 24.38,
+      "sha256": "83d63d4f1b1e5e4ca44f81660e32c89d4031b37604b3cb474d951bd410950122"
+    },
+    "visjev_qwen7b_zeroexp_best.pt": {
+      "bytes": 36170874,
+      "size_mb_decimal": 36.17,
+      "size_mib_binary": 34.5,
+      "sha256": "789ffee6db3d4ff8cd78d8854645694eec663437930936ecec648f4dd9b44cab"
+    },
+    "visjev_qwen3b_ar_lora_seed108.pt": {
+      "bytes": 19710979,
+      "size_mb_decimal": 19.71,
+      "size_mib_binary": 18.8,
+      "sha256": "03972e98438b12c14c9aac91fb7bd3d7db07087c97d300901a8eafbc8bb70eed"
+    },
+    "visjev_qwen7b_zeroexp_seed2027.pt": {
+      "bytes": 36171382,
+      "size_mb_decimal": 36.17,
+      "size_mib_binary": 34.5,
+      "sha256": "5c17563f3f5d26034f7c5962b2aab4c851cd90e25f98e0e14106fe594705f34d"
+    },
+    "visjev_qwen7b_zeroexp_seed3407.pt": {
+      "bytes": 36171382,
+      "size_mb_decimal": 36.17,
+      "size_mib_binary": 34.5,
+      "sha256": "80cb3665c55a79ea48e2633dd6e4ef4a7c847507d1a1b84eacc2558913882afd"
+    },
+    "visjev_internvl3_2b_seed2027.pt": {
+      "bytes": 23091096,
+      "size_mb_decimal": 23.09,
+      "size_mib_binary": 22.02,
+      "sha256": "2df25eccb0f06400809cb7362aa2f294287efde517bb6d7304c5d9f636b5605a"
+    },
+    "visjev_internvl3_2b_seed3407.pt": {
+      "bytes": 23091096,
+      "size_mb_decimal": 23.09,
+      "size_mib_binary": 22.02,
+      "sha256": "b439ca0ff7601ff5064b34d6724732772e12999862f2c82b35bbcbe1264c7d41"
+    }
+  },
+  "canonical_experiment_jsons": {
+    "visjev_3b_calibration_and_earlyexit.json": {
+      "bytes": 5719,
+      "sha256": "1f8ebaad6b27bec532e3086f509d8999ff0b1f6ab60eb4e9cd4cc9520dc0f003"
+    },
+    "visjev_exp11a_cross_arch_llava.json": {
+      "bytes": 6863,
+      "sha256": "97f420eac62a44871a54781293525207f684dd2c60e29b0d7158081ea904fabf"
+    },
+    "visjev_exp11b_multistep.json": {
+      "bytes": 2324,
+      "sha256": "fbdab8432e12ccc978e23cadf651786699c1c81287c05eec53ef66cd070b0815"
+    },
+    "visjev_exp11c_scaling.json": {
+      "bytes": 1622,
+      "sha256": "526f5228e9f840937c35d76b223e4862c8c9eef03bbd9810a28254b28a5a12c7"
+    },
+    "visjev_exp11d_internvl3.json": {
+      "bytes": 6840,
+      "sha256": "5ff01037cd21d0c81295d7c918cf9060c98ec9f20d8a29bb9cda6a5a0f999fc5"
+    },
+    "visjev_p0_3b_stage1a.json": {
+      "bytes": 7672,
+      "sha256": "bde1b730369d4137ada76f3b8d0021e62fcc3cd448ad44b58bdb882a3a377a27"
+    },
+    "visjev_p0_3b_stage1b_fullar.json": {
+      "bytes": 3130,
+      "sha256": "6cec3fe5339942e203482260b6c914449a5051a36e13cee9ca69fdc981df0a6c"
+    },
+    "visjev_p0_3b_stage1c_suite.json": {
+      "bytes": 5179,
+      "sha256": "25b9c2cfe82510f29227b103a85ff0db60744e635861faa7de9b1b74a948d55e"
+    },
+    "visjev_p0_7b_locked.json": {
+      "bytes": 10363,
+      "sha256": "32a3ff30c54f68c4e383f3e2b014fa7c69fc1d9a0838169708ed34c0870ccbc3"
+    },
+    "visjev_p0_ar3b_1272_vectors.json": {
+      "bytes": 56782,
+      "sha256": "b166a96f3597bf6f10b0f2ae235ce8da30f8270be4fffea237c1f3c13df34cb9"
+    },
+    "visjev_phase8_revision_results.json": {
+      "bytes": 3353,
+      "sha256": "0069473df7d88091fbf282b47a1b2afac66dc04048f0ad7c4b99ee046fd28ad7"
+    },
+    "visjev_phase9c_4k_ablation_results.json": {
+      "bytes": 1260,
+      "sha256": "324694bfeb755f33985b52054a45b6e5d31ce3159f99f49a5e48ea20c35469b4"
+    },
+    "visjev_qwen7b_4k_zeroexp.json": {
+      "bytes": 871,
+      "sha256": "8afb148fc05c700c538c975bc5878546d0a6e7afbf95ad27f5880da368b36920"
+    },
+    "visjev_qwen7b_ar_full1272.json": {
+      "bytes": 1682,
+      "sha256": "530dc2745ee495ed41a94ff78868b49121060957f8e24437e220eb2bedb6da89"
+    },
+    "visjev_qwen7b_ar_full1272_vectors.json": {
+      "bytes": 56676,
+      "sha256": "5bbe2b37839ff0ac632c31d50a6711c5b7fa238b770ce9be6f85111ba9c942d8"
+    },
+    "visjev_qwen3b_ar_lora_eval.json": {
+      "bytes": 3139,
+      "sha256": "0ed35eef7f299ae05c9749fa97f940691e732d8007fb527a7477d8ec8b344a13"
+    },
+    "visjev_qwen3b_ar_lora_vectors.json": {
+      "bytes": 56637,
+      "sha256": "e733602770a611e902863ce03cdbf4eed854fe0921bc704a3b6fbb74e32a1ab4"
+    },
+    "visjev_qwen3b_ar_lora_training.json": {
+      "bytes": 905,
+      "sha256": "8f47096695ebf2b2ffd3ca6d8e5487a05579972a0c231cfc40be26ad979318ef"
+    },
+    "cvzoom_significance.json": {
+      "bytes": 17490,
+      "sha256": "23d42e621aea6ee7018679ccd87f6a9c72189eacca97307b3b66bc22d6bd7055"
+    },
+    "visjev_abstention_calibration.json": {
+      "bytes": 8745,
+      "sha256": "7ea5eda41b41d9ee6a971e833c6c3d816c1fd77d2490fef703f114e2e20dffe9"
+    },
+    "visjev_closed_loop_miniwob.json": {
+      "bytes": 14690,
+      "sha256": "a6fcad1a7fb47d37bae300a5252a940a2b715a5594729a50799f21388c9053f0"
+    },
+    "visjev_p0_7b_seed2027.json": {
+      "bytes": 2319,
+      "sha256": "a4f1da2973cef8b80e1dd197f13e9b3ad1a4760913e8e42816d04ab072cb6286"
+    },
+    "visjev_p0_7b_seed3407.json": {
+      "bytes": 2319,
+      "sha256": "2f965a31e60fde61ba97d8535a7529a42f30a67beadb8672ef2a45696825733c"
+    },
+    "visjev_exp11d_internvl3_seed2027.json": {
+      "bytes": 7290,
+      "sha256": "97d51c7a578d61dcd2cb129a946ea57226899819c5865a13768e7a5a1da2635d"
+    },
+    "visjev_exp11d_internvl3_seed3407.json": {
+      "bytes": 7241,
+      "sha256": "b3f0e346987a8f8ff23bc1e228ad6e82336561892498ff8d9f7144f49c3831c0"
+    },
+    "visjev_qwen7b_seed2027_matched300.json": {
+      "bytes": 6527,
+      "sha256": "cf6a14eb471c332e00ad31e741788883e1b6b400646f8bf5115a8e4f35fbdf18"
+    },
+    "visjev_qwen7b_seed3407_matched300.json": {
+      "bytes": 6526,
+      "sha256": "d64e0ef4c949b3fb9b1fc278b760ea5245953ec1b9ba853f6f256073a151817b"
+    },
+    "run_provenance.json": {
+      "bytes": 2039,
+      "sha256": "aa6b891331095d69a6273878134eee37ae23a5d53f6f3f07e74bbbfd16e04c5d"
+    }
+  }
+}

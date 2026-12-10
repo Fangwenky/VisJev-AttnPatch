@@ -1,0 +1,28 @@
+{
+  "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "seed": 108,
+  "train_samples": 1200,
+  "waveui_val_samples": 150,
+  "screenspot_samples_touched": 0,
+  "best_val_token_loss_32": 0.6315318513661623,
+  "train_minutes": 27.35,
+  "checkpoint": "/content/VisJev_acl2027/checkpoints/visjev_qwen3b_ar_lora_seed108.pt",
+  "checkpoint_bytes": 19710979,
+  "lora_config": {
+    "r": 24,
+    "alpha": 48,
+    "dropout": 0.05,
+    "layers": [
+      20,
+      35
+    ]
+  },
+  "model_commit_hash": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "dataset_revisions": {
+    "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+    "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+    "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+  },
+  "code_tree_sha256": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823"
+}

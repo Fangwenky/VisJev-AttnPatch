@@ -1,0 +1,16 @@
+{
+  "checkpoint": "visjev_qwen7b_zeroexp_best.pt",
+  "backbone": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "protocol": "WaveUI-only zero-exposure",
+  "selection_protocol": "waveui_only",
+  "calibration_protocol": "waveui_only",
+  "platt_a": 0.8129,
+  "platt_b": 1.0042,
+  "zoom_theta": 0.85,
+  "theta_selection_split": "fixed",
+  "notes": "Zero-exposure 7B checkpoint; WaveUI Platt parameters.",
+  "sha256": "789ffee6db3d4ff8cd78d8854645694eec663437930936ecec648f4dd9b44cab",
+  "bytes": 36170874,
+  "size_mib": 34.5,
+  "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+}

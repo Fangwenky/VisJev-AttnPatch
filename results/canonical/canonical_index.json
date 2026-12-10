@@ -1,0 +1,1700 @@
+{
+  "manifest_version": "VISJEV-CANONICAL-INDEX-2026-12-09",
+  "generated_by": "build_canonical_index.py",
+  "entries": [
+    {
+      "run_id": "qwen3b_ss80_sp_full1272",
+      "status": "canonical",
+      "method": "sp",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "none",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 81.92,
+        "text": 90.53,
+        "icon": 70.76,
+        "passes": 1.0
+      },
+      "latency": {
+        "p50_ms": 565.304,
+        "mean_ms": 519.513,
+        "p95_ms": 624.651
+      },
+      "prediction_vectors": {
+        "correctness": "acl2027/anonymous_code/results/canonical/qwen3b_p0_vectors.npz#sp",
+        "latency": "acl2027/anonymous_code/results/canonical/qwen3b_p0_vectors.npz#sp_tot_ms"
+      },
+      "source_json": "experiments/visjev_p0_3b_stage1a.json",
+      "notes": "Checkpoint selected on SS80; SP does not use Platt calibration."
+    },
+    {
+      "run_id": "qwen3b_ss80_waveui_cv075_full1272",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "waveui_only",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": 0.8808,
+      "platt_b": 1.0645,
+      "zoom_theta": 0.75,
+      "theta_selection_split": "WaveUI-val n=150",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 85.14,
+        "text": 93.18,
+        "icon": 74.73,
+        "passes": 1.726
+      },
+      "latency": {
+        "p50_ms": 1090.729,
+        "mean_ms": 895.338,
+        "p95_ms": 1203.868
+      },
+      "prediction_vectors": {
+        "correctness": "acl2027/anonymous_code/results/canonical/qwen3b_p0_vectors.npz#wave_cv_sel"
+      },
+      "source_json": "experiments/visjev_p0_3b_stage1a.json",
+      "notes": "SS80-selected checkpoint with WaveUI-only recalibration; not zero-exposure."
+    },
+    {
+      "run_id": "qwen3b_ss80_cv085_full1272",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "screenspot_ss80",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": 0.352,
+      "platt_b": 1.991,
+      "zoom_theta": 0.85,
+      "theta_selection_split": "fixed",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 84.59,
+        "text": 92.76,
+        "icon": 74.01,
+        "passes": 1.465
+      },
+      "latency": {
+        "p50_ms": 605.985,
+        "mean_ms": 762.284,
+        "p95_ms": 1190.77
+      },
+      "prediction_vectors": {
+        "correctness": "acl2027/anonymous_code/results/canonical/qwen3b_p0_vectors.npz#orig_cv85"
+      },
+      "source_json": "experiments/visjev_p0_3b_stage1a.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen3b_ss80_naive085_full1272",
+      "status": "canonical",
+      "method": "naive_zoom",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "screenspot_ss80",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": 0.352,
+      "platt_b": 1.991,
+      "zoom_theta": 0.85,
+      "theta_selection_split": "fixed",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 83.57,
+        "text": 91.09,
+        "icon": 73.83,
+        "passes": 1.465
+      },
+      "latency": {
+        "p50_ms": 605.985,
+        "mean_ms": 762.284,
+        "p95_ms": 1190.77
+      },
+      "prediction_vectors": {
+        "correctness": "acl2027/anonymous_code/results/canonical/qwen3b_p0_vectors.npz#orig_nz85"
+      },
+      "source_json": "experiments/visjev_p0_3b_stage1a.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen3b_ar_full1272",
+      "status": "canonical",
+      "method": "ar",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": null,
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "not_applicable",
+      "calibration_protocol": "not_applicable",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 80.27,
+        "text": 88.72,
+        "icon": 69.31
+      },
+      "latency": {
+        "p50_ms": 2047.17,
+        "mean_ms": 2061.59,
+        "p95_ms": 2281.36
+      },
+      "prediction_vectors": {
+        "correctness": "acl2027/anonymous_code/results/canonical/qwen3b_ar_full1272_vectors.json#hits",
+        "latency": "acl2027/anonymous_code/results/canonical/qwen3b_ar_full1272_vectors.json#lats",
+        "tokens": "acl2027/anonymous_code/results/canonical/qwen3b_ar_full1272_vectors.json#toks"
+      },
+      "source_json": "experiments/visjev_p0_3b_stage1b_fullar.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen3b_ar_matched300",
+      "status": "canonical",
+      "method": "ar",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": null,
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "not_applicable",
+      "calibration_protocol": "not_applicable",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 82.33,
+        "text": 89.7,
+        "icon": 73.33
+      },
+      "latency": {
+        "p50_ms": 2057.56,
+        "mean_ms": 2072.26,
+        "p95_ms": 2285.13
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_3b_stage1b_fullar.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen3b_ss80_sp_matched300",
+      "status": "canonical",
+      "method": "sp",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "none",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 83.33,
+        "passes": 1.0
+      },
+      "latency": {
+        "p50_ms": 565.304,
+        "mean_ms": 519.513,
+        "p95_ms": 624.651
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_3b_stage1a.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen3b_ss80_waveui_cv075_matched300",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "waveui_only",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": 0.8808,
+      "platt_b": 1.0645,
+      "zoom_theta": 0.75,
+      "theta_selection_split": "WaveUI-val n=150",
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 86.67,
+        "passes": 1.726
+      },
+      "latency": {
+        "p50_ms": 1090.729,
+        "mean_ms": 895.338,
+        "p95_ms": 1203.868
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_3b_stage1a.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_matched300",
+      "status": "canonical",
+      "method": "sp",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": "789ffee6db3d4ff8cd78d8854645694eec663437930936ecec648f4dd9b44cab",
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "none",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 86.0,
+        "passes": 1.0
+      },
+      "latency": {
+        "p50_ms": 436.76,
+        "mean_ms": 442.65,
+        "p95_ms": 477.57
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_7b_locked.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cv085_matched300",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": "789ffee6db3d4ff8cd78d8854645694eec663437930936ecec648f4dd9b44cab",
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "waveui_only",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": 0.8129,
+      "platt_b": 1.0042,
+      "zoom_theta": 0.85,
+      "theta_selection_split": "fixed",
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 88.0,
+        "passes": 1.902
+      },
+      "latency": {
+        "p50_ms": 863.88,
+        "mean_ms": 811.17,
+        "p95_ms": 954.49
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_7b_locked.json",
+      "notes": ""
+    },
+    {
+      "run_id": "internvl3_ss80_sp_matched300",
+      "status": "canonical",
+      "method": "sp",
+      "backbone": "InternVL3-2B",
+      "checkpoint_sha256": "f9bf3c041e4764913cf3c92fdcd8e9b4b2532285f2b2e66d8dc1a0576a9ecdb9",
+      "model_revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "none",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 77.0,
+        "passes": 1.0
+      },
+      "latency": {
+        "mean_ms": 214.4,
+        "p50_ms": 214.3
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11d_internvl3.json",
+      "notes": ""
+    },
+    {
+      "run_id": "internvl3_ss80_cv90_matched300",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "InternVL3-2B",
+      "checkpoint_sha256": "f9bf3c041e4764913cf3c92fdcd8e9b4b2532285f2b2e66d8dc1a0576a9ecdb9",
+      "model_revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "screenspot_ss80",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 80,
+      "platt_a": 0.439,
+      "platt_b": 2.56,
+      "zoom_theta": 0.9,
+      "theta_selection_split": "test_sweep",
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 79.0,
+        "passes": 1.2206160000000001
+      },
+      "latency": {
+        "mean_ms": 323.0,
+        "p50_ms": 424.8
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11d_internvl3.json",
+      "notes": ""
+    },
+    {
+      "run_id": "llava_ss80_sp_matched300",
+      "status": "deprecated",
+      "method": "sp",
+      "backbone": "LLaVA-1.5-7B",
+      "checkpoint_sha256": null,
+      "model_revision": "b234b804b114d9e37bb655e11cbbb5f5e971b7a9",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "none",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 11.33,
+        "passes": 1.0
+      },
+      "latency": {
+        "mean_ms": 230.0,
+        "p50_ms": 229.6
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11a_cross_arch_llava.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen3b_abstention_calibration_waveui",
+      "status": "canonical",
+      "method": "abstention_calibration",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "waveui_only",
+      "evaluation_subset": "waveui_val_150",
+      "split_spec": "WaveUI validation clean samples 2400:2550; first 100 fit, last 50 threshold selection",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": 0.3847,
+      "platt_b": 0.3132,
+      "zoom_theta": 0.27,
+      "theta_selection_split": "WaveUI-val last 50",
+      "n": 150,
+      "text_n": null,
+      "icon_n": null,
+      "metrics": {
+        "fit_ece": 0.0455,
+        "fit_brier": 0.0769,
+        "selection_ece": 0.0994,
+        "selection_brier": 0.0936
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_abstention_calibration.json",
+      "notes": "SS80-selected checkpoint. WaveUI mismatched-instruction negatives; calibration is not zero-exposure."
+    },
+    {
+      "run_id": "qwen3b_miniwob_closed_loop",
+      "status": "canonical",
+      "method": "closed_loop",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "screenspot_ss80",
+      "evaluation_subset": "miniwob_20_episodes",
+      "split_spec": "4 tasks x 5 seeds; max 3 actions; real Playwright state transitions",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 80,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 20,
+      "text_n": null,
+      "icon_n": null,
+      "metrics": {
+        "ar_success": 30.0,
+        "visjev_cv_success": 40.0,
+        "ar_episode_ms": 4923.12,
+        "visjev_cv_episode_ms": 829.21
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_closed_loop_miniwob.json",
+      "notes": "Supplementary closed-loop MiniWoB++ benchmark, not OSWorld or live Mind2Web."
+    },
+    {
+      "run_id": "qwen3b_cvzoom_significance",
+      "status": "canonical",
+      "method": "significance",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "screenspot_ss80",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 80,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "acc_a": 83.569,
+        "acc_b": 84.591,
+        "diff_pp": 1.022,
+        "diff_ci95": [
+          -0.157,
+          2.201
+        ],
+        "n01": 37,
+        "n10": 24,
+        "p": 0.12373144253809167,
+        "holm_p": 0.12373144253809167
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/cvzoom_significance.json",
+      "notes": "Primary Naive Zoom vs CV-Zoom comparison; exact McNemar + 5000 bootstrap + Holm."
+    },
+    {
+      "run_id": "qwen3b_zeroexp_sp_seed108",
+      "status": "canonical",
+      "method": "sp",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "83d63d4f1b1e5e4ca44f81660e32c89d4031b37604b3cb474d951bd410950122",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "none",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 80.27,
+        "text": 88.44,
+        "icon": 69.68
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_3b_stage1c_suite.json",
+      "notes": "Zero-exposure suite seed=108; peak layer=27."
+    },
+    {
+      "run_id": "qwen3b_zeroexp_cv85_seed108",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "83d63d4f1b1e5e4ca44f81660e32c89d4031b37604b3cb474d951bd410950122",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "waveui_only",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": 0.9717,
+      "platt_b": 1.1854,
+      "zoom_theta": 0.85,
+      "theta_selection_split": "fixed",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 83.96
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_3b_stage1c_suite.json",
+      "notes": "Zero-exposure suite seed=108; fixed theta=0.85."
+    },
+    {
+      "run_id": "qwen3b_zeroexp_sp_seed3407",
+      "status": "deprecated",
+      "method": "sp",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": null,
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "none",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 80.27,
+        "text": 88.86,
+        "icon": 69.13
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_3b_stage1c_suite.json",
+      "notes": "Zero-exposure suite seed=3407; peak layer=27."
+    },
+    {
+      "run_id": "qwen3b_zeroexp_cv85_seed3407",
+      "status": "deprecated",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": null,
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "waveui_only",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": 0.7356,
+      "platt_b": 1.0049,
+      "zoom_theta": 0.85,
+      "theta_selection_split": "fixed",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 84.28
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_3b_stage1c_suite.json",
+      "notes": "Zero-exposure suite seed=3407; fixed theta=0.85."
+    },
+    {
+      "run_id": "qwen3b_zeroexp_sp_seed2027",
+      "status": "deprecated",
+      "method": "sp",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": null,
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "none",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 59.12,
+        "text": 64.62,
+        "icon": 51.99
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_3b_stage1c_suite.json",
+      "notes": "Zero-exposure suite seed=2027; peak layer=24."
+    },
+    {
+      "run_id": "qwen3b_zeroexp_cv85_seed2027",
+      "status": "deprecated",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": null,
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "waveui_only",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": 1.3768,
+      "platt_b": 2.1083,
+      "zoom_theta": 0.85,
+      "theta_selection_split": "fixed",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 65.25
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_3b_stage1c_suite.json",
+      "notes": "Zero-exposure suite seed=2027; fixed theta=0.85."
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_full1272",
+      "status": "canonical",
+      "method": "sp",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": "789ffee6db3d4ff8cd78d8854645694eec663437930936ecec648f4dd9b44cab",
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "none",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 83.88,
+        "text": 91.09,
+        "icon": 74.55,
+        "passes": 1.0
+      },
+      "latency": {
+        "p50_ms": 436.76,
+        "mean_ms": 442.65,
+        "p95_ms": 477.57
+      },
+      "prediction_vectors": {
+        "correctness": "acl2027/anonymous_code/results/canonical/qwen7b_p0_vectors.npz#sp",
+        "latency": "acl2027/anonymous_code/results/canonical/qwen7b_p0_vectors.npz#latency_ms"
+      },
+      "source_json": "experiments/visjev_p0_7b_locked.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cv082_full1272",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": "789ffee6db3d4ff8cd78d8854645694eec663437930936ecec648f4dd9b44cab",
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "waveui_only",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": 0.8129,
+      "platt_b": 1.0042,
+      "zoom_theta": 0.82,
+      "theta_selection_split": "fixed",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 87.03,
+        "text": 92.2,
+        "icon": 80.32,
+        "passes": 1.858
+      },
+      "latency": {
+        "p50_ms": 862.97,
+        "mean_ms": 793.62,
+        "p95_ms": 954.09
+      },
+      "prediction_vectors": {
+        "correctness": "acl2027/anonymous_code/results/canonical/qwen7b_p0_vectors.npz#cv_selected"
+      },
+      "source_json": "experiments/visjev_p0_7b_locked.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cv085_full1272",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": "789ffee6db3d4ff8cd78d8854645694eec663437930936ecec648f4dd9b44cab",
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "waveui_only",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": 0.8129,
+      "platt_b": 1.0042,
+      "zoom_theta": 0.85,
+      "theta_selection_split": "fixed",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 87.03,
+        "text": 92.2,
+        "icon": 80.32,
+        "passes": 1.902
+      },
+      "latency": {
+        "p50_ms": 863.88,
+        "mean_ms": 811.17,
+        "p95_ms": 954.49
+      },
+      "prediction_vectors": {
+        "correctness": "acl2027/anonymous_code/results/canonical/qwen7b_p0_vectors.npz#cv85"
+      },
+      "source_json": "experiments/visjev_p0_7b_locked.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen7b_zeroexp_cvselected_full1272",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": "789ffee6db3d4ff8cd78d8854645694eec663437930936ecec648f4dd9b44cab",
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "waveui_only",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": 0.8129,
+      "platt_b": 1.0042,
+      "zoom_theta": 0.8,
+      "theta_selection_split": "WaveUI-val n=150",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 86.95,
+        "text": 92.2,
+        "icon": 80.14,
+        "passes": 1.836
+      },
+      "latency": {
+        "p50_ms": 862.51,
+        "mean_ms": 784.78,
+        "p95_ms": 954.09
+      },
+      "prediction_vectors": {
+        "correctness": "acl2027/anonymous_code/results/canonical/qwen7b_p0_vectors.npz#cv_selected"
+      },
+      "source_json": "experiments/visjev_p0_7b_locked.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen7b_ss80_cv085_audit_full1272",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": "789ffee6db3d4ff8cd78d8854645694eec663437930936ecec648f4dd9b44cab",
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "screenspot_ss80",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 80,
+      "platt_a": 0.504,
+      "platt_b": 2.366,
+      "zoom_theta": 0.85,
+      "theta_selection_split": "fixed",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 85.14,
+        "text": 91.36,
+        "icon": 77.08,
+        "passes": 1.276
+      },
+      "latency": {
+        "p50_ms": 463.39,
+        "mean_ms": 558.9,
+        "p95_ms": 943.2
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_7b_locked.json",
+      "notes": "Secondary SS80-calibrated audit; not zero-exposure."
+    },
+    {
+      "run_id": "qwen7b_ar_matched300",
+      "status": "canonical",
+      "method": "ar",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": null,
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "not_applicable",
+      "calibration_protocol": "not_applicable",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 79.33,
+        "text": 85.45,
+        "icon": 71.85
+      },
+      "latency": {
+        "p50_ms": 3016.47,
+        "mean_ms": 3011.66,
+        "p95_ms": 3264.28
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_7b_locked.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen7b_ar_full1272",
+      "status": "canonical",
+      "method": "ar",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": null,
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "not_applicable",
+      "calibration_protocol": "not_applicable",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 77.75,
+        "text": 83.57,
+        "icon": 70.22
+      },
+      "latency": {
+        "p50_ms": 2982.57,
+        "mean_ms": 2975.53,
+        "p95_ms": 3230.71
+      },
+      "prediction_vectors": {
+        "correctness": "acl2027/anonymous_code/results/canonical/qwen7b_ar_full1272_vectors.json#hits",
+        "latency": "acl2027/anonymous_code/results/canonical/qwen7b_ar_full1272_vectors.json#lats",
+        "tokens": "acl2027/anonymous_code/results/canonical/qwen7b_ar_full1272_vectors.json#toks"
+      },
+      "source_json": "experiments/visjev_qwen7b_ar_full1272.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen3b_ar_lora_full1272",
+      "status": "canonical",
+      "method": "ar_lora",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "03972e98438b12c14c9aac91fb7bd3d7db07087c97d300901a8eafbc8bb70eed",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "not_applicable",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 78.38,
+        "text": 85.52,
+        "icon": 69.13
+      },
+      "latency": {
+        "p50_ms": 2229.22,
+        "mean_ms": 2212.13,
+        "p95_ms": 2314.81
+      },
+      "prediction_vectors": {
+        "correctness": "acl2027/anonymous_code/results/canonical/qwen3b_ar_lora_vectors.json#hits",
+        "latency": "acl2027/anonymous_code/results/canonical/qwen3b_ar_lora_vectors.json#lats",
+        "tokens": "acl2027/anonymous_code/results/canonical/qwen3b_ar_lora_vectors.json#toks"
+      },
+      "source_json": "experiments/visjev_qwen3b_ar_lora_eval.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_seed2027_matched300",
+      "status": "canonical",
+      "method": "sp",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": "5c17563f3f5d26034f7c5962b2aab4c851cd90e25f98e0e14106fe594705f34d",
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "none",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 85.0,
+        "text": 92.12,
+        "icon": 76.3
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_7b_seed2027.json",
+      "notes": "Fresh seed-specific matched-300 evaluation; inherited full-1272 fields were removed."
+    },
+    {
+      "run_id": "qwen7b_zeroexp_sp_seed3407_matched300",
+      "status": "canonical",
+      "method": "sp",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": "80cb3665c55a79ea48e2633dd6e4ef4a7c847507d1a1b84eacc2558913882afd",
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "none",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 87.33,
+        "text": 93.94,
+        "icon": 79.26
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_p0_7b_seed3407.json",
+      "notes": "Fresh seed-specific matched-300 evaluation; inherited full-1272 fields were removed."
+    },
+    {
+      "run_id": "internvl3_ss80_sp_full1272",
+      "status": "canonical",
+      "method": "sp",
+      "backbone": "OpenGVLab/InternVL3-2B-hf",
+      "checkpoint_sha256": "f9bf3c041e4764913cf3c92fdcd8e9b4b2532285f2b2e66d8dc1a0576a9ecdb9",
+      "model_revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "none",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 76.65,
+        "text": 87.47,
+        "icon": 62.64,
+        "passes": 1.0
+      },
+      "latency": {
+        "mean_ms": 214.4,
+        "p50_ms": 214.3
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11d_internvl3.json",
+      "notes": ""
+    },
+    {
+      "run_id": "internvl3_ss80_cv_full1272",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "OpenGVLab/InternVL3-2B-hf",
+      "checkpoint_sha256": "f9bf3c041e4764913cf3c92fdcd8e9b4b2532285f2b2e66d8dc1a0576a9ecdb9",
+      "model_revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "screenspot_ss80",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 80,
+      "platt_a": 0.439,
+      "platt_b": 2.56,
+      "zoom_theta": 0.9,
+      "theta_selection_split": "test_sweep",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 78.54,
+        "text": 88.44,
+        "icon": 65.7,
+        "passes": 1.2206160000000001
+      },
+      "latency": {
+        "mean_ms": 323.0,
+        "p50_ms": 424.8
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11d_internvl3.json",
+      "notes": ""
+    },
+    {
+      "run_id": "internvl3_ar_matched300",
+      "status": "canonical",
+      "method": "ar",
+      "backbone": "OpenGVLab/InternVL3-2B-hf",
+      "checkpoint_sha256": null,
+      "model_revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "not_applicable",
+      "calibration_protocol": "not_applicable",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 43.67,
+        "text": 49.09,
+        "icon": 37.04
+      },
+      "latency": {
+        "mean_ms": 1128.4,
+        "p50_ms": 1113.2
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11d_internvl3.json",
+      "notes": ""
+    },
+    {
+      "run_id": "llava_ss80_sp_full1272",
+      "status": "deprecated",
+      "method": "sp",
+      "backbone": "llava-hf/llava-1.5-7b-hf",
+      "checkpoint_sha256": null,
+      "model_revision": null,
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "none",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 10.93,
+        "text": 10.58,
+        "icon": 11.37,
+        "passes": 1.0
+      },
+      "latency": {
+        "mean_ms": 230.0,
+        "p50_ms": 229.6
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11a_cross_arch_llava.json",
+      "notes": ""
+    },
+    {
+      "run_id": "llava_ss80_cv_full1272",
+      "status": "deprecated",
+      "method": "cv_zoom",
+      "backbone": "llava-hf/llava-1.5-7b-hf",
+      "checkpoint_sha256": null,
+      "model_revision": null,
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "screenspot_ss80",
+      "evaluation_subset": "full_1272",
+      "split_spec": "ScreenSpot-v2 full n=1272",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 80,
+      "platt_a": 0.87,
+      "platt_b": 1.372,
+      "zoom_theta": 0.85,
+      "theta_selection_split": "test_sweep",
+      "n": 1272,
+      "text_n": 718,
+      "icon_n": 554,
+      "metrics": {
+        "overall": 11.87,
+        "text": 11.7,
+        "icon": 12.09,
+        "passes": 1.24453
+      },
+      "latency": {
+        "mean_ms": 345.2,
+        "p50_ms": 236.5
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11a_cross_arch_llava.json",
+      "notes": ""
+    },
+    {
+      "run_id": "llava_ar_matched300",
+      "status": "deprecated",
+      "method": "ar",
+      "backbone": "llava-hf/llava-1.5-7b-hf",
+      "checkpoint_sha256": null,
+      "model_revision": null,
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "not_applicable",
+      "calibration_protocol": "not_applicable",
+      "evaluation_subset": "matched_300",
+      "split_spec": "ScreenSpot-v2 shuffled seed=42 first 300",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 300,
+      "text_n": 165,
+      "icon_n": 135,
+      "metrics": {
+        "overall": 15.67,
+        "text": 23.03,
+        "icon": 6.67
+      },
+      "latency": {
+        "mean_ms": 1551.8,
+        "p50_ms": 1563.8
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11a_cross_arch_llava.json",
+      "notes": ""
+    },
+    {
+      "run_id": "qwen3b_4k_tiled_zoom_overlap000",
+      "status": "canonical",
+      "method": "tiled_unconditional_zoom",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "screenspot_ss80",
+      "calibration_protocol": "none",
+      "evaluation_subset": "screenspot_pro_200",
+      "split_spec": "ScreenSpot-Pro test first 200",
+      "screenspot_selection_count": 80,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 200,
+      "text_n": null,
+      "icon_n": null,
+      "metrics": {
+        "overall": 32.0,
+        "tiled": 20.0
+      },
+      "latency": {},
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_phase9c_4k_ablation_results.json",
+      "notes": "No confidence verification in current 4K path."
+    },
+    {
+      "run_id": "qwen7b_4k_tiled_zoom_zeroexp",
+      "status": "canonical",
+      "method": "tiled_unconditional_zoom",
+      "backbone": "Qwen2.5-VL-7B",
+      "checkpoint_sha256": "789ffee6db3d4ff8cd78d8854645694eec663437930936ecec648f4dd9b44cab",
+      "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "waveui_only",
+      "calibration_protocol": "none",
+      "evaluation_subset": "screenspot_pro_200",
+      "split_spec": "ScreenSpot-Pro test first 200",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 200,
+      "text_n": null,
+      "icon_n": null,
+      "metrics": {
+        "overall": 40.0,
+        "tiled": 20.0,
+        "single_pass": 2.0
+      },
+      "latency": {
+        "mean_ms": 2047.3
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_qwen7b_4k_zeroexp.json",
+      "notes": "Zero-exposure 7B checkpoint; unconditional 4x zoom without confidence verification."
+    },
+    {
+      "run_id": "mind2web_offline_official_ar",
+      "status": "canonical",
+      "method": "ar",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": null,
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "not_applicable",
+      "calibration_protocol": "not_applicable",
+      "evaluation_subset": "mind2web_offline",
+      "split_spec": "40 trajectories / 278 ready steps / 139 pre-transition screens",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 278,
+      "text_n": null,
+      "icon_n": null,
+      "metrics": {
+        "step_acc": 67.99,
+        "all_step_hit_rate": 30.0,
+        "false_refusal": 0.0
+      },
+      "latency": {
+        "trajectory_grounding_sec": 16.98
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11b_multistep.json",
+      "notes": "Offline oracle-state + oracle-target-conditioned viewport; parse failures must be separated from abstention."
+    },
+    {
+      "run_id": "mind2web_offline_visjev_3b_sp",
+      "status": "canonical",
+      "method": "sp",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "not_applicable",
+      "calibration_protocol": "not_applicable",
+      "evaluation_subset": "mind2web_offline",
+      "split_spec": "40 trajectories / 278 ready steps / 139 pre-transition screens",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 278,
+      "text_n": null,
+      "icon_n": null,
+      "metrics": {
+        "step_acc": 56.12,
+        "all_step_hit_rate": 12.5,
+        "false_refusal": 19.42
+      },
+      "latency": {
+        "trajectory_grounding_sec": 2.47
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11b_multistep.json",
+      "notes": "Offline oracle-state + oracle-target-conditioned viewport; parse failures must be separated from abstention."
+    },
+    {
+      "run_id": "mind2web_offline_visjev_3b_cvzoom85",
+      "status": "canonical",
+      "method": "cv_zoom",
+      "backbone": "Qwen2.5-VL-3B",
+      "checkpoint_sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "code_commit": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823",
+      "dataset_revisions": {
+        "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+        "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+        "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+      },
+      "selection_protocol": "not_applicable",
+      "calibration_protocol": "not_applicable",
+      "evaluation_subset": "mind2web_offline",
+      "split_spec": "40 trajectories / 278 ready steps / 139 pre-transition screens",
+      "screenspot_selection_count": 0,
+      "screenspot_calibration_count": 0,
+      "platt_a": null,
+      "platt_b": null,
+      "zoom_theta": null,
+      "theta_selection_split": null,
+      "n": 278,
+      "text_n": null,
+      "icon_n": null,
+      "metrics": {
+        "step_acc": 59.35,
+        "all_step_hit_rate": 17.5,
+        "false_refusal": 19.42
+      },
+      "latency": {
+        "trajectory_grounding_sec": 3.03
+      },
+      "prediction_vectors": {},
+      "source_json": "experiments/visjev_exp11b_multistep.json",
+      "notes": "Offline oracle-state + oracle-target-conditioned viewport; parse failures must be separated from abstention."
+    }
+  ]
+}

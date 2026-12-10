@@ -1,0 +1,16 @@
+{
+  "checkpoint": "visjev_internvl3_2b_seed3407.pt",
+  "backbone": "OpenGVLab/InternVL3-2B-hf",
+  "protocol": "SS80-selected/calibrated",
+  "selection_protocol": "screenspot_ss80",
+  "calibration_protocol": "screenspot_ss80",
+  "platt_a": 0.439,
+  "platt_b": 2.56,
+  "zoom_theta": 0.9,
+  "theta_selection_split": "test_sweep",
+  "notes": "InternVL3 seed checkpoint; theta=0.90 is a test sweep point.",
+  "sha256": "b439ca0ff7601ff5064b34d6724732772e12999862f2c82b35bbcbe1264c7d41",
+  "bytes": 23091096,
+  "size_mib": 22.02,
+  "model_revision": "899155015275a9b7338c7f4677e19c784e0e5a21"
+}

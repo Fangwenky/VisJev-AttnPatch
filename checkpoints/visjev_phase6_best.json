@@ -1,0 +1,16 @@
+{
+  "checkpoint": "visjev_phase6_best.pt",
+  "backbone": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "protocol": "SS80-selected/WaveUI-calibrated",
+  "selection_protocol": "screenspot_ss80",
+  "calibration_protocol": "waveui_only",
+  "platt_a": 0.8808,
+  "platt_b": 1.0645,
+  "zoom_theta": 0.75,
+  "theta_selection_split": "WaveUI-val n=150",
+  "notes": "Primary 3B checkpoint. SP does not require Platt; CV-Zoom defaults to the WaveUI-selected operating point.",
+  "sha256": "e47017710bdc44872e98270c40f6f4f49a4b008865154f45da2653372d77f3b8",
+  "bytes": 30491298,
+  "size_mib": 29.08,
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+}

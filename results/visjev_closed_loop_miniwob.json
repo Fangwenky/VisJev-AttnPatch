@@ -1,0 +1,596 @@
+{
+  "summary": {
+    "ar": {
+      "episodes": 20,
+      "success_rate": 30.0,
+      "mean_steps": 2.2,
+      "mean_model_latency_ms": 4621.82,
+      "mean_episode_latency_ms": 4923.12
+    },
+    "visjev_cv": {
+      "episodes": 20,
+      "success_rate": 40.0,
+      "mean_steps": 2.2,
+      "mean_model_latency_ms": 549.98,
+      "mean_episode_latency_ms": 829.21
+    }
+  },
+  "episodes": [
+    {
+      "task": "click-test",
+      "seed": 11,
+      "method": "ar",
+      "instruction": "Click the button.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(55,78)",
+        "click(55,78)",
+        "click(55,78)"
+      ],
+      "model_latency_ms": 6181.16,
+      "episode_latency_ms": 6618.51
+    },
+    {
+      "task": "click-test",
+      "seed": 29,
+      "method": "ar",
+      "instruction": "Click the button.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(76,95)",
+        "click(76,95)",
+        "click(76,95)"
+      ],
+      "model_latency_ms": 5796.51,
+      "episode_latency_ms": 6198.74
+    },
+    {
+      "task": "click-test",
+      "seed": 47,
+      "method": "ar",
+      "instruction": "Click the button.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(55,85)",
+        "click(55,85)",
+        "click(55,85)"
+      ],
+      "model_latency_ms": 5518.72,
+      "episode_latency_ms": 5923.13
+    },
+    {
+      "task": "click-test",
+      "seed": 83,
+      "method": "ar",
+      "instruction": "Click the button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(60,91)"
+      ],
+      "model_latency_ms": 1864.0,
+      "episode_latency_ms": 1999.2
+    },
+    {
+      "task": "click-test",
+      "seed": 131,
+      "method": "ar",
+      "instruction": "Click the button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(120,125)"
+      ],
+      "model_latency_ms": 1939.34,
+      "episode_latency_ms": 2075.96
+    },
+    {
+      "task": "click-button",
+      "seed": 11,
+      "method": "ar",
+      "instruction": "Click on the \"Okay\" button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(28,75)"
+      ],
+      "model_latency_ms": 1950.23,
+      "episode_latency_ms": 2086.82
+    },
+    {
+      "task": "click-button",
+      "seed": 29,
+      "method": "ar",
+      "instruction": "Click on the \"next\" button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(26,75)"
+      ],
+      "model_latency_ms": 2003.36,
+      "episode_latency_ms": 2139.86
+    },
+    {
+      "task": "click-button",
+      "seed": 47,
+      "method": "ar",
+      "instruction": "Click on the \"Ok\" button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(18,96)"
+      ],
+      "model_latency_ms": 2080.74,
+      "episode_latency_ms": 2218.91
+    },
+    {
+      "task": "click-button",
+      "seed": 83,
+      "method": "ar",
+      "instruction": "Click on the \"Ok\" button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(22,138)"
+      ],
+      "model_latency_ms": 2084.18,
+      "episode_latency_ms": 2221.26
+    },
+    {
+      "task": "click-button",
+      "seed": 131,
+      "method": "ar",
+      "instruction": "Click on the \"No\" button.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(21,30)",
+        "click(21,30)",
+        "click(21,30)"
+      ],
+      "model_latency_ms": 5890.32,
+      "episode_latency_ms": 6300.53
+    },
+    {
+      "task": "choose-list",
+      "seed": 11,
+      "method": "ar",
+      "instruction": "Select Tana from the list and click Submit.",
+      "success": false,
+      "steps": 1,
+      "actions": [
+        "click(86,86)"
+      ],
+      "model_latency_ms": 2113.0,
+      "episode_latency_ms": 2249.36
+    },
+    {
+      "task": "choose-list",
+      "seed": 29,
+      "method": "ar",
+      "instruction": "Select Angelina from the list and click Submit.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(80,66)",
+        "click(140,159)",
+        "click(80,66)"
+      ],
+      "model_latency_ms": 6477.51,
+      "episode_latency_ms": 6899.68
+    },
+    {
+      "task": "choose-list",
+      "seed": 47,
+      "method": "ar",
+      "instruction": "Select Madeline from the list and click Submit.",
+      "success": false,
+      "steps": 1,
+      "actions": [
+        "click(86,86)"
+      ],
+      "model_latency_ms": 2184.83,
+      "episode_latency_ms": 2322.45
+    },
+    {
+      "task": "choose-list",
+      "seed": 83,
+      "method": "ar",
+      "instruction": "Select Timor-Leste from the list and click Submit.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(81,67)",
+        "click(119,137)",
+        "click(81,67)"
+      ],
+      "model_latency_ms": 6583.18,
+      "episode_latency_ms": 7003.51
+    },
+    {
+      "task": "choose-list",
+      "seed": 131,
+      "method": "ar",
+      "instruction": "Select Maren from the list and click Submit.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(76,52)",
+        "click(76,52)",
+        "click(76,52)"
+      ],
+      "model_latency_ms": 6668.27,
+      "episode_latency_ms": 7073.89
+    },
+    {
+      "task": "login-user",
+      "seed": 11,
+      "method": "ar",
+      "instruction": "Enter the username \"bernardine\" and the password \"BB2\" into the text fields and press login.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(73,90)",
+        "click(73,90)",
+        "click(73,90)"
+      ],
+      "model_latency_ms": 6614.38,
+      "episode_latency_ms": 7019.96
+    },
+    {
+      "task": "login-user",
+      "seed": 29,
+      "method": "ar",
+      "instruction": "Enter the username \"beaulah\" and the password \"57C\" into the text fields and press login.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(73,90)",
+        "click(73,90)",
+        "click(73,90)"
+      ],
+      "model_latency_ms": 6608.72,
+      "episode_latency_ms": 7013.73
+    },
+    {
+      "task": "login-user",
+      "seed": 47,
+      "method": "ar",
+      "instruction": "Enter the username \"lyda\" and the password \"6Q\" into the text fields and press login.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(73,90)",
+        "click(73,90)",
+        "click(73,90)"
+      ],
+      "model_latency_ms": 6633.75,
+      "episode_latency_ms": 7035.57
+    },
+    {
+      "task": "login-user",
+      "seed": 83,
+      "method": "ar",
+      "instruction": "Enter the username \"dolores\" and the password \"rB\" into the text fields and press login.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(73,90)",
+        "click(73,90)",
+        "click(73,90)"
+      ],
+      "model_latency_ms": 6631.18,
+      "episode_latency_ms": 7033.87
+    },
+    {
+      "task": "login-user",
+      "seed": 131,
+      "method": "ar",
+      "instruction": "Enter the username \"vanda\" and the password \"WbyLf\" into the text fields and press login.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(73,90)",
+        "click(73,90)",
+        "click(73,90)"
+      ],
+      "model_latency_ms": 6613.08,
+      "episode_latency_ms": 7027.38
+    },
+    {
+      "task": "click-test",
+      "seed": 11,
+      "method": "visjev_cv",
+      "instruction": "Click the button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(41,162)"
+      ],
+      "model_latency_ms": 448.3,
+      "episode_latency_ms": 575.81
+    },
+    {
+      "task": "click-test",
+      "seed": 29,
+      "method": "visjev_cv",
+      "instruction": "Click the button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(83,162)"
+      ],
+      "model_latency_ms": 328.0,
+      "episode_latency_ms": 456.07
+    },
+    {
+      "task": "click-test",
+      "seed": 47,
+      "method": "visjev_cv",
+      "instruction": "Click the button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(59,160)"
+      ],
+      "model_latency_ms": 163.6,
+      "episode_latency_ms": 291.19
+    },
+    {
+      "task": "click-test",
+      "seed": 83,
+      "method": "visjev_cv",
+      "instruction": "Click the button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(39,90)"
+      ],
+      "model_latency_ms": 327.1,
+      "episode_latency_ms": 454.78
+    },
+    {
+      "task": "click-test",
+      "seed": 131,
+      "method": "visjev_cv",
+      "instruction": "Click the button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(118,115)"
+      ],
+      "model_latency_ms": 171.0,
+      "episode_latency_ms": 299.29
+    },
+    {
+      "task": "click-button",
+      "seed": 11,
+      "method": "visjev_cv",
+      "instruction": "Click on the \"Okay\" button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(27,69)"
+      ],
+      "model_latency_ms": 167.2,
+      "episode_latency_ms": 294.6
+    },
+    {
+      "task": "click-button",
+      "seed": 29,
+      "method": "visjev_cv",
+      "instruction": "Click on the \"next\" button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(31,82)"
+      ],
+      "model_latency_ms": 168.3,
+      "episode_latency_ms": 295.97
+    },
+    {
+      "task": "click-button",
+      "seed": 47,
+      "method": "visjev_cv",
+      "instruction": "Click on the \"Ok\" button.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(37,87)",
+        "click(37,87)",
+        "click(37,87)"
+      ],
+      "model_latency_ms": 504.9,
+      "episode_latency_ms": 883.01
+    },
+    {
+      "task": "click-button",
+      "seed": 83,
+      "method": "visjev_cv",
+      "instruction": "Click on the \"Ok\" button.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(103,137)",
+        "click(101,137)",
+        "click(101,137)"
+      ],
+      "model_latency_ms": 672.8,
+      "episode_latency_ms": 1051.48
+    },
+    {
+      "task": "click-button",
+      "seed": 131,
+      "method": "visjev_cv",
+      "instruction": "Click on the \"No\" button.",
+      "success": true,
+      "steps": 1,
+      "actions": [
+        "click(8,99)"
+      ],
+      "model_latency_ms": 333.7,
+      "episode_latency_ms": 461.0
+    },
+    {
+      "task": "choose-list",
+      "seed": 11,
+      "method": "visjev_cv",
+      "instruction": "Select Tana from the list and click Submit.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "noop",
+        "noop",
+        "noop"
+      ],
+      "model_latency_ms": 504.6,
+      "episode_latency_ms": 874.65
+    },
+    {
+      "task": "choose-list",
+      "seed": 29,
+      "method": "visjev_cv",
+      "instruction": "Select Angelina from the list and click Submit.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(139,61)",
+        "click(136,64)",
+        "click(140,62)"
+      ],
+      "model_latency_ms": 675.2,
+      "episode_latency_ms": 1075.28
+    },
+    {
+      "task": "choose-list",
+      "seed": 47,
+      "method": "visjev_cv",
+      "instruction": "Select Madeline from the list and click Submit.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "noop",
+        "noop",
+        "noop"
+      ],
+      "model_latency_ms": 497.8,
+      "episode_latency_ms": 869.13
+    },
+    {
+      "task": "choose-list",
+      "seed": 83,
+      "method": "visjev_cv",
+      "instruction": "Select Timor-Leste from the list and click Submit.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "noop",
+        "noop",
+        "noop"
+      ],
+      "model_latency_ms": 504.9,
+      "episode_latency_ms": 876.79
+    },
+    {
+      "task": "choose-list",
+      "seed": 131,
+      "method": "visjev_cv",
+      "instruction": "Select Maren from the list and click Submit.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(139,63)",
+        "click(137,65)",
+        "click(140,63)"
+      ],
+      "model_latency_ms": 506.3,
+      "episode_latency_ms": 906.84
+    },
+    {
+      "task": "login-user",
+      "seed": 11,
+      "method": "visjev_cv",
+      "instruction": "Enter the username \"bernardine\" and the password \"BB2\" into the text fields and press login.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(29,70)",
+        "click(29,70)",
+        "click(29,70)"
+      ],
+      "model_latency_ms": 1007.1,
+      "episode_latency_ms": 1387.52
+    },
+    {
+      "task": "login-user",
+      "seed": 29,
+      "method": "visjev_cv",
+      "instruction": "Enter the username \"beaulah\" and the password \"57C\" into the text fields and press login.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(21,78)",
+        "click(31,69)",
+        "click(21,78)"
+      ],
+      "model_latency_ms": 1008.6,
+      "episode_latency_ms": 1388.58
+    },
+    {
+      "task": "login-user",
+      "seed": 47,
+      "method": "visjev_cv",
+      "instruction": "Enter the username \"lyda\" and the password \"6Q\" into the text fields and press login.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(30,69)",
+        "click(30,69)",
+        "click(30,69)"
+      ],
+      "model_latency_ms": 1002.4,
+      "episode_latency_ms": 1380.15
+    },
+    {
+      "task": "login-user",
+      "seed": 83,
+      "method": "visjev_cv",
+      "instruction": "Enter the username \"dolores\" and the password \"rB\" into the text fields and press login.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(29,70)",
+        "click(29,70)",
+        "click(29,70)"
+      ],
+      "model_latency_ms": 1003.4,
+      "episode_latency_ms": 1379.23
+    },
+    {
+      "task": "login-user",
+      "seed": 131,
+      "method": "visjev_cv",
+      "instruction": "Enter the username \"vanda\" and the password \"WbyLf\" into the text fields and press login.",
+      "success": false,
+      "steps": 3,
+      "actions": [
+        "click(29,70)",
+        "click(29,70)",
+        "click(29,70)"
+      ],
+      "model_latency_ms": 1004.4,
+      "episode_latency_ms": 1382.87
+    }
+  ],
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "model_commit_hash": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "dataset_revisions": {
+    "screenspot_v2": "e585981517e2a2ef3ec4ab6a0668008baca24137",
+    "screenspot_pro": "b27ece4fc8d3b92a2289b056ce3c3783502dc4c9",
+    "waveui_25k": "1b77b749cb4c9936f35838ed8cb0f1b69957ad08"
+  },
+  "code_tree_sha256": "04f5d8efe543de76b94f23c6d8b1b432331addf69e3ed064a9206f853b086823"
+}

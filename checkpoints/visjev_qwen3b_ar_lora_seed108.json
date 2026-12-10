@@ -1,0 +1,16 @@
+{
+  "checkpoint": "visjev_qwen3b_ar_lora_seed108.pt",
+  "backbone": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "protocol": "WaveUI-only AR-LoRA baseline",
+  "selection_protocol": "waveui_only",
+  "calibration_protocol": "not_applicable",
+  "platt_a": null,
+  "platt_b": null,
+  "zoom_theta": null,
+  "theta_selection_split": "not_applicable",
+  "notes": "Autoregressive coordinate-generation baseline; not a VisJev QK-pointer checkpoint.",
+  "sha256": "03972e98438b12c14c9aac91fb7bd3d7db07087c97d300901a8eafbc8bb70eed",
+  "bytes": 19710979,
+  "size_mib": 18.8,
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+}
